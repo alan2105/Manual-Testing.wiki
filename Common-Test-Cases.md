@@ -29,6 +29,7 @@
 * Verify the login fields are cleared after signout and come back to login screen
 * To check the Error messages and Confirmation message has coming properly or not
 * To check the Error messages and confirmation message has displaying valid information.
+* Error/Confirmation messages and popup should be clear after refreshing web page.
 
 ## Email/Username and Password
 
